@@ -2,9 +2,9 @@
 
 Student Details
 
-Name Shashwat Gupta
+Name Saatvik Sharma
 
-Reg.No.- 24BCE11149
+Reg.No.- 24BCE10613
 
 
 
@@ -152,13 +152,14 @@ Step 3: Execute the Scripts
 
 
 
-####  Output
+#### Output
 
 
 
 All scripts were tested in a Linux environment
 
 Execution screenshots are included in the project report PDF
+
 
 
 #### Notes
@@ -174,6 +175,7 @@ The goal of this assignment is to understand:
 Open-source tools
 
 Their real-world usage
+
 
 
 #### Conclusion
